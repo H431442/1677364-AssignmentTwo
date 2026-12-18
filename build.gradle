@@ -1,0 +1,4 @@
+// Top-level build file for COMPX202 Assignment Two: Whack-a-Mole
+plugins {
+    id 'com.android.application' version '8.13.0' apply false
+}
